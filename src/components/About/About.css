@@ -1,0 +1,21 @@
+.about__inner {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-4);
+  max-width: 720px;
+  text-align: center;
+}
+.about .eyebrow::after {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: var(--color-gold);
+}
+.about__title {
+  font-size: var(--display-md);
+}
+.about__text {
+  max-width: 58ch;
+  color: var(--color-muted);
+  font-size: var(--text-lg);
+}

@@ -1,0 +1,83 @@
+.kits {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--color-background);
+}
+/* Celular: a foto vira uma faixa no topo da seção e o texto fica abaixo */
+@media (max-width: 899px) {
+  .kits {
+    padding-top: 0;
+  }
+  .kits__bg {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: 92% center;
+    margin-bottom: var(--space-6);
+  }
+}
+.kits__inner {
+  display: grid;
+  align-items: center;
+}
+.kits__copy {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-4);
+}
+.kits__title {
+  font-size: var(--display-md);
+}
+.kits__text {
+  color: var(--color-muted);
+  font-size: var(--text-lg);
+  max-width: 46ch;
+}
+.kits__occasions {
+  list-style: none;
+  margin: 0 0 var(--space-2);
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.kits__occasions li {
+  padding: 6px 14px;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.6);
+  font-size: var(--text-sm);
+  color: var(--color-muted);
+}
+@media (min-width: 900px) {
+  .kits {
+    background: var(--color-surface);
+  }
+  /* Computador: a foto é o fundo da seção; a parede lisa à esquerda recebe o texto */
+  .kits__bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
+  }
+  .kits::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(90deg, rgba(251, 248, 244, 0.55) 0%, rgba(251, 248, 244, 0.25) 45%, rgba(251, 248, 244, 0) 65%);
+    pointer-events: none;
+  }
+  .kits__inner {
+    min-height: 560px;
+  }
+  .kits__copy {
+    max-width: 560px;
+  }
+}

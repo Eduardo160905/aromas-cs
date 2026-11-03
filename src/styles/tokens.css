@@ -1,0 +1,73 @@
+/**
+ * DESIGN SYSTEM DA AROMAS CS
+ * Mude as cores, fontes e espaçamentos aqui e o site inteiro acompanha.
+ */
+:root {
+  /* Cores */
+  --color-background: #fbf8f4;   /* off-white quente */
+  --color-surface: #f4ede4;      /* creme */
+  --color-surface-2: #ebe1d4;    /* bege */
+  --color-line: #e2d6c6;         /* linhas finas */
+  --color-primary: #3a2e27;      /* marrom café, botões principais */
+  --color-primary-hover: #251d18;
+  --color-secondary: #b48a7f;    /* nude rosado, vem do logo */
+  --color-secondary-soft: #f1e3dd;
+  --color-gold: #a8875a;         /* dourado discreto, só em detalhes */
+  --color-text: #2b231e;
+  --color-muted: #6f6158;
+  --color-on-primary: #fbf8f4;
+  --color-danger: #9b5a4f;
+  --color-focus: #8a6a4a;
+
+  /* Tipografia */
+  --font-display: "Cormorant Garamond", "Times New Roman", serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --display-sm: clamp(1.6rem, 1.3rem + 1.2vw, 2.1rem);
+  --display-md: clamp(2rem, 1.5rem + 2vw, 2.9rem);
+  --display-lg: clamp(2.6rem, 1.8rem + 3.6vw, 4.6rem);
+  --tracking-wide: 0.16em;
+
+  /* Espaçamento */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: 6.5rem;
+  --section-y: clamp(4rem, 3rem + 4vw, 7rem);
+  --gutter: clamp(1rem, 0.6rem + 2vw, 2.5rem);
+  --container: 1200px;
+
+  /* Formas */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --radius-arch: 999px 999px var(--radius-md) var(--radius-md);
+
+  /* Sombras (sutis de propósito) */
+  --shadow-sm: 0 1px 2px rgba(58, 46, 39, 0.06);
+  --shadow-md: 0 10px 30px -12px rgba(58, 46, 39, 0.18);
+  --shadow-lg: 0 24px 60px -20px rgba(58, 46, 39, 0.28);
+
+  /* Movimento */
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration: 280ms;
+  --duration-slow: 700ms;
+
+  --header-h: 64px;
+}
+
+@media (min-width: 900px) {
+  :root {
+    --header-h: 76px;
+  }
+}

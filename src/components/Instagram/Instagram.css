@@ -1,0 +1,37 @@
+.insta {
+  padding-block: var(--space-7);
+  border-block: 1px solid var(--color-line);
+}
+.insta__inner {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: var(--space-4);
+}
+.insta__icon {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-secondary-soft);
+  color: var(--color-secondary);
+}
+.insta__title {
+  font-size: var(--display-sm);
+}
+.insta__text {
+  margin-top: var(--space-2);
+  color: var(--color-muted);
+}
+.insta__text strong {
+  color: var(--color-text);
+  font-weight: 600;
+}
+@media (min-width: 900px) {
+  .insta__inner {
+    grid-template-columns: auto 1fr auto;
+    text-align: left;
+    gap: var(--space-6);
+  }
+}

@@ -1,0 +1,23 @@
+.featured {
+  background: var(--color-surface);
+}
+.featured .pcard {
+  background: transparent;
+}
+.featured__grid {
+  display: grid;
+  gap: var(--space-7);
+  max-width: 440px;
+  margin-inline: auto;
+}
+@media (min-width: 760px) {
+  .featured__grid {
+    /* se houver menos de 3 destaques, a grade encolhe e fica centralizada */
+    max-width: calc(var(--cols, 3) * 380px);
+    grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+    gap: var(--space-5);
+  }
+  .featured__grid > :nth-child(2) {
+    margin-top: var(--space-7);
+  }
+}
