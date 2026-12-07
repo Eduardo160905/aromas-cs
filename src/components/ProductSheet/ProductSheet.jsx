@@ -29,7 +29,9 @@ export default function ProductSheet() {
   const variant = variants.find((v) => v.name === selected);
   const available = product.available !== false;
   // Foto da fragrância escolhida; se a fragrância não tem foto, não mostramos foto de outra.
-  const image = variants.length > 1 ? variant?.image ?? null : product.image;
+  // variantImages: false → as opções não têm foto própria; mostra sempre a capa
+  const ownImages = product.variantImages !== false;
+  const image = ownImages && variants.length > 1 ? variant?.image ?? null : product.image;
   const imageAlt = variant && variants.length > 1 ? `${product.name}, ${(product.variantLabel || "fragrância").toLowerCase()} ${variant.name}` : product.name;
 
   const addAndClose = () => {
@@ -69,9 +71,11 @@ export default function ProductSheet() {
                 {variants.map((v) => (
                   <label key={v.name} className={`variant ${selected === v.name ? "is-selected" : ""}`}>
                     <input type="radio" name="variant" value={v.name} checked={selected === v.name} onChange={() => setSelected(v.name)} />
-                    <span className="variant__thumb">
-                      <ProductImage src={v.image} alt="" ratio="1 / 1" />
-                    </span>
+                    {ownImages && (
+                      <span className="variant__thumb">
+                        <ProductImage src={v.image} alt="" ratio="1 / 1" />
+                      </span>
+                    )}
                     <span className="variant__text">
                       <span className="variant__name">{v.name}</span>
                       {v.notes && <span className="variant__insp">{v.notes}</span>}

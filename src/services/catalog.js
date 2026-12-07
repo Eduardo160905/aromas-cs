@@ -30,7 +30,7 @@ function variantItem(p, v) {
     key: `${p.id}::${v.name}`,
     variantOf: p.name,
     price: priceOf(p, v.name),
-    image: v.image ?? null, // sem foto da opção, não mostramos foto de outra
+    image: p.variantImages === false ? p.image : v.image ?? null, // sem foto da opção, não mostramos foto de outra
     variants: [v],
   };
 }

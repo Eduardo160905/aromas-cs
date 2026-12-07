@@ -62,6 +62,8 @@ Para mostrar as notas de uma fragrância embaixo do nome, use `notes`, por exemp
 
 Quando as opções não são fragrâncias (cores ou modelos de um kit, por exemplo), use `variantLabel: "Modelo"` no produto. O card passa a mostrar "3 modelos" e a janela do produto mostra "Modelo" em vez de "Fragrância".
 
+Se as opções não têm foto própria (tamanhos de caixinha, por exemplo), use `variantImages: false` no produto: a janela mostra sempre a capa e as opções aparecem sem miniatura.
+
 Se uma opção custa diferente das outras, coloque `price` na variante: `{ name: "Cerâmica", image: "...", price: 80 }`. Ao escolher a opção, o preço da janela do produto muda, e o card mostra "A partir de" com o menor valor. A sacola e a mensagem do WhatsApp usam o preço da opção escolhida.
 
 Para colocar um produto nos "Mais vendidos", que é a ordem padrão do catálogo, adicione `bestseller` com a posição: `bestseller: 1` aparece primeiro, `bestseller: 2` em seguida, e assim por diante. Os produtos sem esse campo vêm depois, na ordem de `order`. O filtro "Ordenar por" do catálogo também tem ordem alfabética e maior preço, e não precisa de configuração.
