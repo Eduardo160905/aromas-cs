@@ -31,7 +31,7 @@ export default function ProductCard({ product, categoryName = "", size = "defaul
           {!available && <span className="tag tag--muted">Indisponível</span>}
           {available && product.badge && <span className="tag">{product.badge}</span>}
         </span>
-        {hasChoice && <span className="pcard__count">{variants.length} {product.variantLabel ? `${product.variantLabel.toLowerCase()}s` : "fragrâncias"}</span>}
+        {hasChoice && <span className="pcard__count">{variants.length} {product.variantLabelPlural || (product.variantLabel ? `${product.variantLabel.toLowerCase()}s` : "fragrâncias")}</span>}
       </button>
 
       <div className="pcard__body">
